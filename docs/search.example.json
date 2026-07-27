@@ -1,0 +1,29 @@
+{
+  "_instalar_en": "Perfiles\\Nombre Apellido - [DNI]_ARG\\busqueda.json",
+  "activo": true,
+  "salario_minimo_usd_mes": 1500,
+  "horas_semanales_max": 30,
+  "keywords": [
+    "virtual assistant",
+    "operations coordinator",
+    "automation",
+    "autocad",
+    "executive assistant",
+    "back office",
+    "customer support latam",
+    "soporte whatsapp",
+    "asistente virtual",
+    "asistente administrativo",
+    "coordinador de operaciones",
+    "atencion al cliente remoto",
+    "atencion whatsapp",
+    "soporte administrativo",
+    "asistente ejecutivo"
+  ],
+  "skills_bloqueantes": ["n8n", "make.com", "gohighlevel", "go high level"],
+  "idioma_cv": "auto",
+  "cv_adjuntos": [
+    "cv/cv_nombre_apellido_EN_20260719.docx",
+    "cv/cv_nombre_apellido_ES_20260719.docx"
+  ]
+}

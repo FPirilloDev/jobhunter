@@ -1,0 +1,24 @@
+flowchart TD
+    A["Tarea de Windows JobHunterV2<br/>(mediodía + login, oculta, pythonw)"] --> B{"cadence.should_run()<br/>¿pasaron ≥ 2 días?"}
+    B -- no --> Z["Sale en ~1 seg<br/>(no consume corrida)"]
+    B -- sí --> C["tomar_lock()<br/>state_v2.lock"]
+    C --> D["cargar_perfiles()<br/>busqueda.json activo=true"]
+    D --> E["sources.fetch_all()<br/>APIs de empleo · 0 tokens"]
+    E --> F["sources.prefiltrar()<br/>dedupe · antigüedad · ubicación ·<br/>bloqueantes · salario · score → top 60"]
+    F --> G["ai.triage() — Haiku<br/>ALTA / MEDIA / DESCARTADA"]
+    G --> H["ai.evaluar_finalista() — Sonnet<br/>veredicto + carta + focos CV"]
+    H --> I["ai.adaptar_cv() — Sonnet<br/>→ cv.guardar_cv_adaptado() .md + .docx"]
+    I --> J["report: reporte_YYYYMMDD.md<br/>+ HTML con mail_template.html"]
+    J --> K["mailer.enviar()<br/>SMTP Gmail → mail_postulaciones.txt"]
+    K --> L["costs.Ledger → logs/costs.csv"]
+    L --> M["state.save_state()<br/>corrida +1 · última OK"]
+    M --> N["soltar_lock()"]
+
+    G -.->|topes de gasto| X["costs.Ledger.check()<br/>ANTES de cada llamada API<br/>tope corrida 1.50 USD · mes 10 USD"]
+    H -.-> X
+    I -.-> X
+
+    subgraph PANEL["Panel de control (separado del motor)"]
+      P1["Franco.bat → asistente IA conversacional"] --> P2["panel_control.md +<br/>archivos del perfil"]
+      P2 --> P3["editar keywords / historia / perfil ·<br/>pausar/reanudar · resolver consultas"]
+    end

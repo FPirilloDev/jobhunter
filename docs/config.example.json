@@ -1,0 +1,20 @@
+{
+  "cadencia_dias": 2,
+  "modelo_triage": "claude-haiku-4-5-20251001",
+  "modelo_redaccion": "claude-sonnet-5",
+  "tope_mensual_usd": 10.0,
+  "tope_por_corrida_usd": 1.5,
+  "max_candidatos_prefiltro": 60,
+  "max_finalistas_sonnet": 5,
+  "antiguedad_maxima_dias": 8,
+  "mail_avisos": "[EMAIL_ADMIN]",
+  "fuentes": {
+    "remotive": true,
+    "remoteok": true,
+    "jobicy": true,
+    "arbeitnow": true,
+    "himalayas": true
+  },
+  "adjuntar_cv_base": false,
+  "dias_retener_cv": 90
+}
