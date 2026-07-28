@@ -1,9 +1,3 @@
-<!--
-  PLANTILLA README — adaptable. Sumá features/secciones sin romper la estructura.
-  Los marcadores <!-- ADD:* --> indican dónde crece cada parte.
-  Idioma: español. Versión en inglés: README.md
--->
-
 # 🎯 JobHunter v2
 
 **Un motor autónomo de búsqueda de empleo remoto.** Cada 2 días junta ofertas de

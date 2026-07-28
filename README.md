@@ -1,9 +1,3 @@
-<!--
-  README TEMPLATE — adaptable. Añadí features/secciones sin romper la estructura.
-  Marcadores <!-- ADD:* --> señalan dónde crece cada parte.
-  Idioma: inglés (principal). Versión en español: README.es.md
--->
-
 # 🎯 JobHunter v2
 
 **An autonomous remote-job hunting engine.** Every 2 days it pulls listings from
